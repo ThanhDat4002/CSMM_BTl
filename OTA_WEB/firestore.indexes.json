@@ -1,0 +1,33 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "firmware_versions",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "device_mac",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "version",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "firmware_versions",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "device_mac",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "timestamp",
+          "order": "DESCENDING"
+        }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}

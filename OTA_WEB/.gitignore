@@ -1,0 +1,26 @@
+# ─── Dependencies ──────────────────────────────────────────────
+node_modules/
+frontend/node_modules/
+functions/node_modules/
+
+# ─── Build output ──────────────────────────────────────────────
+frontend/dist/
+
+# ─── Secrets (NEVER commit) ───────────────────────────────────
+.env
+serviceAccount.json
+server_private.pem
+*.pem
+
+# ─── Firebase ──────────────────────────────────────────────────
+.firebase/
+
+# ─── Logs & temp ───────────────────────────────────────────────
+*.log
+*.enc
+*.tmp
+
+# ─── OS files ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini

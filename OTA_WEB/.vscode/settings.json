@@ -1,0 +1,9 @@
+{
+  "files.exclude": {
+    "api/node_modules": true,
+    "api/.env": true,
+    "api/package-lock.json": true,
+    "node_modules": false,
+    "package-lock.json": true
+  }
+}
