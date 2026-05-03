@@ -2,7 +2,6 @@
 
 Hệ thống quản lý cập nhật Firmware từ xa (Over-The-Air) cho ESP32, tích hợp pipeline mã hóa đa tầng (AES-256-CTR, ECDSA-P256, ECIES) và bảng điều khiển (Dashboard) hiện đại.
 
----
 
 ##  Cấu trúc dự án 
 
@@ -15,7 +14,6 @@ Dự án được tổ chức theo cấu trúc tinh gọn, dễ quản lý:
 *    **`.env`**: File cấu hình duy nhất cho toàn bộ hệ thống.
 *    **`server.js`**: Server chạy local để phát triển và test.
 
----
 
 ##  Tính năng bảo mật (Crypto Pipeline)
 
@@ -25,7 +23,7 @@ Hệ thống bảo vệ Firmware qua 4 lớp:
 3.  **Encryption**: AES-256-CTR (Session Key) bảo mật nội dung.
 4.  **Key Wrapping**: ECIES (Device Public Key) chuyển khóa an toàn đến từng thiết bị.
 
----
+
 
 ##  Hướng dẫn sử dụng 
 
@@ -84,7 +82,6 @@ Mỗi khi bạn có thay đổi về code hoặc cấu hình:
    firebase deploy
    ```
 
----
 
 ##  Lưu ý quan trọng
 *   **Phiên bản (Version)**: ESP32 sẽ chỉ cập nhật nếu `Version` trên server **lớn hơn** `Version` hiện tại của nó (Cơ chế Anti-Rollback).
